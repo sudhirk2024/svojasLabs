@@ -1,1 +1,10 @@
-/*    /index.html   200
+# No redirect rules on purpose.
+#
+# Cloudflare Pages ignores a `404` status in this file and canonicalises any
+# rewrite to /index.html (a redirect to `/`, not a rewrite), so an SPA fallback
+# here either breaks deep links or turns every unknown URL into a soft 200.
+#
+# Instead, the build writes a real `index.html` for every route listed in
+# public/sitemap.xml plus a `404.html`, so the host serves each route as a
+# static file and answers every unmatched path with a genuine 404. Add new
+# routes to the sitemap and they are generated automatically.
