@@ -63,14 +63,7 @@ export const DELIVERY_MODES: DeliveryMode[] = [
     description:
       'Collaborate face-to-face on whiteboards, pair-debug production FastAPI & PostgreSQL pipelines, and network with senior engineers from Pune’s premier tech parks—without battling weekday traffic.',
     tagsTitle: 'Engineers join us from',
-    tags: [
-      'Kharadi',
-      'Kharadi (EON IT Park)',
-      'Wadgaon Sheri',
-      'Yerwada (Commerzone)',
-      'Magarpatta City',
-      'Weikfield IT Park',
-    ],
+    tags: ['Kharadi', 'EON IT Park', 'East Pune'],
     accent: 'indigo',
   },
   {
