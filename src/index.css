@@ -111,6 +111,13 @@
     transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
+  /* Gradient border pulse on card hover */
+  .gradient-border:hover {
+    box-shadow: 0 0 0 2px var(--gradient-color, indigo),
+                  0 4px 20px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
   /* Reduced-motion: disable all card animations */
   @media (prefers-reduced-motion: reduce) {
     .animate-card-in,
@@ -119,11 +126,124 @@
     .animate-card-in-delay-3,
     .animate-card-in-delay-4,
     .animate-card-in-delay-5,
-    .card-lift {
+    .card-lift,
+    .gradient-border:hover {
       animation-duration: 0.01ms !important;
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
       transform: none !important;
+      box-shadow: none !important;
+    }
+  }
+
+  /* Button glow on hover */
+  .button-glow:hover {
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4),
+                  0 0 0 1px rgba(99, 102, 241, 0.15);
+    transition: box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Pulse shine for primary action */
+  @keyframes shine {
+    0% { background-position: 200% center; }
+    100% { background-position: -200% center; }
+  }
+  .shine-text {
+    background: linear-gradient(90deg, var(--sh-start, #fff), var(--sh-end, #6366f1));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shine 3s ease-in-out infinite;
+  }
+
+  /* Floating subtle motion for hero accent */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .floating {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  /* Staggered text reveal for section headings */
+  @keyframes text-reveal {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  .text-reveal {
+    opacity: 0;
+    animation: text-reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  .text-reveal-delay-1 { animation-delay: 100ms; }
+  .text-reveal-delay-2 { animation-delay: 200ms; }
+  .text-reveal-delay-3 { animation-delay: 300ms; }
+
+  /* Hover ripple for primary buttons */
+  @keyframes ripple {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+    100% { transform: scale(1); }
+  }
+  .btn-ripple {
+    position: relative; overflow: hidden;
+  }
+  .btn-ripple::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(circle, var(--ripple-color, rgba(99, 102, 241, 0.3)) 10%, transparent 10.01%);
+    animation: ripple 1.5s ease-out infinite;
+    opacity: 0;
+  }
+  .btn-ripple:active::after {
+    animation: ripple 0.8s ease-out forwards;
+    opacity: 1;
+  }
+
+  /* Marquee for course highlights */
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .marquee {
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee__inner {
+    display: inline-block;
+    animation: marquee 30s linear infinite;
+  }
+
+  /* Reduced-motion: disable all enhanced animations */
+  @media (prefers-reduced-motion: reduce) {
+    .button-glow:hover {
+      box-shadow: none !important;
+      transition: none !important;
+    }
+    .shine-text {
+      animation: none !important;
+      background-clip: text !important;
+      -webkit-background-clip: text !important;
+      color: var(--sh-end, #6366f1) !important;
+    }
+    .floating {
+      animation: none !important;
+      transform: none !important;
+    }
+    .text-reveal {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    .btn-ripple::after {
+      animation: none !important;
+      opacity: 0 !important;
+    }
+    .btn-ripple:active::after {
+      animation: none !important;
+    }
+    .marquee__inner {
+      animation: none !important;
     }
   }
 }
+
