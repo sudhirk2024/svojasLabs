@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { cn } from '@/lib/cn';
+import { useReveal } from '@/lib/useReveal';
 import { Badge } from './Badge';
 
 interface SectionHeadingProps {
@@ -29,8 +30,10 @@ export function SectionHeading({
   children,
 }: SectionHeadingProps) {
   const Heading = level;
+  const revealRef = useReveal<HTMLDivElement>();
   return (
     <div
+      ref={revealRef}
       className={cn(
         'max-w-3xl',
         align === 'center' && 'mx-auto text-center',

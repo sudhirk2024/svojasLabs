@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -36,6 +47,32 @@
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  /* One-shot entrance used by the hero, which is above the fold. */
+  .animate-rise {
+    animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  /*
+   * Scroll reveal. The base rule keeps content visible, and the JS-driven
+   * data attributes only hide it once an observer is actually attached, so a
+   * failed script or a zero-height element can never leave text invisible.
+   */
+  [data-reveal] {
+    transition:
+      opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  [data-reveal='pending'] {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  [data-reveal='shown'] {
+    opacity: 1;
+    transform: none;
   }
 
   /* Engineering grid backdrop for dark hero surfaces. */

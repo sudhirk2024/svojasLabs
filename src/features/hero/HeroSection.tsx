@@ -22,7 +22,10 @@ export function HeroSection() {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl text-center">
-          <Badge tone="on-dark" className="mb-6 gap-2 px-4 py-1.5 text-xs normal-case tracking-normal sm:text-sm">
+          <Badge
+            tone="on-dark"
+            className="mb-6 animate-rise gap-2 px-4 py-1.5 text-xs normal-case tracking-normal sm:text-sm"
+          >
             <span
               className="h-2 w-2 shrink-0 rounded-full bg-emerald-400 animate-pulse"
               aria-hidden="true"
@@ -34,18 +37,27 @@ export function HeroSection() {
             <span className="hidden whitespace-nowrap sm:inline">Live online: pan-India</span>
           </Badge>
 
-          <h1 className="text-balance text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.1]">
+          <h1
+            className="animate-rise text-balance text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.1]"
+            style={{ animationDelay: '80ms' }}
+          >
             From data foundations to{' '}
             <span className="bg-gradient-to-r from-indigo-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">
               production AI
             </span>
           </h1>
 
-          <p className="mx-auto mt-5 max-w-2xl text-balance text-sm font-medium text-slate-200 sm:text-base">
+          <p
+            className="mx-auto mt-5 max-w-2xl animate-rise text-balance text-sm font-medium text-slate-200 sm:text-base"
+            style={{ animationDelay: '160ms' }}
+          >
             {BRAND.positioning}.
           </p>
 
-          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          <p
+            className="mx-auto mt-4 max-w-2xl animate-rise text-base leading-relaxed text-slate-300 sm:text-lg"
+            style={{ animationDelay: '220ms' }}
+          >
             Skip beginner Python syntax and hollow placement gimmicks. Master production{' '}
             <span className="font-mono text-indigo-300">FastAPI</span>,{' '}
             <span className="font-mono text-indigo-300">Pydantic v2</span>,{' '}
@@ -56,7 +68,10 @@ export function HeroSection() {
             intensive, practitioner-led months.
           </p>
 
-          <div className="mt-9 flex flex-col items-center justify-center gap-3.5 sm:flex-row">
+          <div
+            className="mt-9 flex animate-rise flex-col items-center justify-center gap-3.5 sm:flex-row"
+            style={{ animationDelay: '300ms' }}
+          >
             <ButtonLink to="/#masterclass" variant="primary" size="lg" className="w-full sm:w-auto">
               <Calendar className="h-4 w-4" aria-hidden="true" />
               Reserve the free 90-minute masterclass
@@ -68,7 +83,10 @@ export function HeroSection() {
             </ButtonLink>
           </div>
 
-          <p className="mt-4 font-mono text-xs text-slate-400">
+          <p
+            className="mt-4 animate-rise font-mono text-xs text-slate-400"
+            style={{ animationDelay: '360ms' }}
+          >
             {nextCohort.mode} cohort starts {nextCohort.startsOn} —{' '}
             <a
               href="/#cohorts"
@@ -78,7 +96,10 @@ export function HeroSection() {
             </a>
           </p>
 
-          <div className="mt-10 grid grid-cols-1 gap-4 border-y border-slate-800/80 py-5 text-left sm:grid-cols-3 sm:gap-3">
+          <div
+            className="mt-10 grid animate-rise grid-cols-1 gap-4 border-y border-slate-800/80 py-5 text-left sm:grid-cols-3 sm:gap-3"
+            style={{ animationDelay: '420ms' }}
+          >
             {PROGRAM_HIGHLIGHTS.map(({ icon: Icon, label, strong, accent }) => (
               <div key={strong} className="flex items-center gap-3 sm:justify-start">
                 <Icon
@@ -96,7 +117,7 @@ export function HeroSection() {
             ))}
           </div>
 
-          <div className="mt-8">
+          <div className="mt-8 animate-rise" style={{ animationDelay: '480ms' }}>
             <p className="mb-3 font-mono text-xs uppercase tracking-widest text-slate-400">
               Production stack you will ship
             </p>
