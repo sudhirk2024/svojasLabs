@@ -1,0 +1,7 @@
+# Cloudflare Pages project configuration.
+# `wrangler pages deploy` reads this file, so the project name and output
+# directory stay in one place. Override the project per deploy with
+# `--project-name=<name>` if yours differs.
+name = "svojas-labs-web"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-30"

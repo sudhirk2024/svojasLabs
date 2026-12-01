@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Sticky header height, so in-page anchors do not land underneath it. */
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    @apply bg-slate-50 font-sans text-slate-900 antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-indigo-500 ring-offset-2 ring-offset-white;
+  }
+
+  /* Respect the user's motion preference across the whole page. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Engineering grid backdrop for dark hero surfaces. */
+  .grid-backdrop {
+    background-image:
+      linear-gradient(to right, rgba(99, 102, 241, 0.18) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(99, 102, 241, 0.18) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+}
