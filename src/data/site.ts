@@ -4,6 +4,18 @@
  * sitemap, so navigation never drifts from the pages that exist.
  */
 
+/**
+ * Brand identity, declared once. Header, footer, page titles and structured
+ * data all read from here, so the brand is never restated by hand.
+ */
+export const BRAND = {
+  name: 'Nodalix Academy',
+  /** Primary positioning — architecture-first. */
+  tagline: 'From Data Foundations to Production AI',
+  /** Secondary positioning — practitioner-led. */
+  positioning: 'Applied Data Science & Enterprise AI — built by engineers, for engineers',
+} as const;
+
 export interface NavLink {
   label: string;
   href: string;

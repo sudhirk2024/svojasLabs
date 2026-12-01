@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { BRAND } from '@/data/site';
 
 /**
  * SEO service — per-route document head management.
@@ -9,11 +10,11 @@ import { useEffect } from 'react';
  */
 
 /** Canonical origin, overridable per environment via VITE_SITE_URL. */
-export const SITE_URL = (import.meta.env.VITE_SITE_URL ?? 'https://svojaslabs.in').replace(
+export const SITE_URL = (import.meta.env.VITE_SITE_URL ?? 'https://nodalix-academy-web.pages.dev').replace(
   /\/+$/,
   ''
 );
-export const SITE_NAME = 'Svojas Labs';
+export const SITE_NAME = BRAND.name;
 
 interface SeoOptions {
   title: string;

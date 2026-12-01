@@ -14,7 +14,7 @@ export function PostPage() {
   const post = findPost(slug);
 
   useSeo({
-    title: post ? `${post.title} — Svojas Labs` : 'Resource not found — Svojas Labs',
+    title: post ? `${post.title} — Nodalix Academy` : 'Resource not found — Nodalix Academy',
     description: post?.excerpt ?? 'This resource could not be found.',
     path: `/resources/${slug ?? ''}`,
     type: 'article',

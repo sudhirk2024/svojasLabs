@@ -1,4 +1,4 @@
-# Svojas Labs — website
+# Nodalix Academy — website
 
 Static marketing site for the Applied Enterprise AI Engineering programme.
 React + TypeScript + Vite + Tailwind, deployed as static assets (Cloudflare Pages ready).
@@ -29,7 +29,7 @@ Deploy `dist/` to Cloudflare Pages. `public/_redirects` provides the SPA fallbac
 | Root directory | `/` (or `svojasLabs/` if this sits in a larger repo) |
 | Node version | `22` (`.nvmrc`; set `NODE_VERSION=22` in Pages too) |
 
-`wrangler.toml` pins the project name (`svojas-labs-web`) and output directory
+`wrangler.toml` pins the project name (`nodalix-academy-web`) and output directory
 for CLI deploys. Rename it there or pass `--project-name` if yours differs.
 
 ### Environment variables
@@ -40,7 +40,7 @@ does not affect the running build.
 
 | Variable | Required | Where | Purpose |
 |---|---|---|---|
-| `VITE_SITE_URL` | at launch | Pages env (Production **and** Preview) | Canonical origin for canonical/OG/JSON-LD, e.g. `https://svojaslabs.in` |
+| `VITE_SITE_URL` | at launch | Pages env (Production **and** Preview) | Canonical origin for canonical/OG/JSON-LD, e.g. `https://nodalixacademy.in` |
 | `VITE_ANALYTICS_PROVIDER` | optional | Pages env | `plausible`, `umami` or `ga4` |
 | `VITE_ANALYTICS_SITE_ID` | with provider | Pages env | Plausible domain or Umami website id |
 | `VITE_GA_MEASUREMENT_ID` | GA4 only | Pages env | `G-XXXXXXX` |
@@ -181,10 +181,10 @@ client-side route change.
 Visible `TBC` / `Provisional` tags and `ProvisionalNote` blocks mark everything
 unverified. Checklist:
 
-- [ ] **Domain** — `https://svojaslabs.in` did not resolve at `2026-11-30` (NXDOMAIN, no MX records) and is used in `index.html`, `public/sitemap.xml`, `public/robots.txt` and the default `VITE_SITE_URL`. Register the domain, set `VITE_SITE_URL`, and update those static files.
+- [ ] **Domain** — the site currently canonicalises to `https://nodalix-academy-web.pages.dev`, which is live, in four places: `index.html`, `public/sitemap.xml`, `public/robots.txt` and the `SITE_URL` fallback in `src/services/seo.ts`. `nodalixacademy.in` is not registered. When the real domain exists, update those four files and set `VITE_SITE_URL`, otherwise canonical and sitemap URLs will disagree.
 - [ ] **Phone/WhatsApp** — `+91 98XXX XXXXX` is a placeholder; `tel:` links stay disabled until it is replaced in `src/services/contact.ts`.
-- [ ] **Email** — `admissions@svojaslabs.in` cannot receive mail while the domain has no MX records. Confirm the mailbox (or switch to a deliverable address).
-- [ ] **Booking links** — `https://lu.ma/svojas-labs` and `https://cal.com/svojas-labs/15min` both returned 404 on `2026-11-30`. Both CTAs are currently hidden behind `lumaMasterclassReady` / `calBookingReady` in `src/services/contact.ts`; set the flag to `true` once the page responds 200.
+- [ ] **Email** — `admissions@nodalixacademy.in` cannot receive mail while the domain has no MX records. Confirm the mailbox (or switch to a deliverable address).
+- [ ] **Booking links** — `https://lu.ma/nodalix-academy` and `https://cal.com/nodalix-academy/15min` both returned 404 on `2026-11-30`. Both CTAs are currently hidden behind `lumaMasterclassReady` / `calBookingReady` in `src/services/contact.ts`; set the flag to `true` once the page responds 200.
 - [ ] **Analytics activation** — `VITE_ANALYTICS_PROVIDER=plausible` is set, but no site ID exists yet (Plausible identifies a site by its domain, so the domain must exist first). Add `VITE_ANALYTICS_SITE_ID` to enable it; until then the build ships zero third-party scripts and logs a warning at build time.
 - [ ] `src/data/instructor.ts` — instructor bio, proof points, cohort-size cap.
 - [ ] `src/data/cohorts.ts` — real start dates, then set `provisional: false`.

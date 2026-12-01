@@ -16,7 +16,7 @@ export function CourseDetailPage() {
   const course = findCourse(slug);
 
   useSeo({
-    title: course ? `${course.title} — Svojas Labs` : 'Course not found — Svojas Labs',
+    title: course ? `${course.title} — Nodalix Academy` : 'Course not found — Nodalix Academy',
     description: course?.summary ?? 'This course could not be found.',
     path: `/courses/${slug ?? ''}`,
     jsonLd: course

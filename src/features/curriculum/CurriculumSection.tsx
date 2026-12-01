@@ -29,7 +29,7 @@ export function CurriculumSection() {
         />
         <ButtonLink
           href={buildWhatsAppUrl(
-            `Hi ${CONTACT_CONFIG.instructorName}, please share the detailed 6-month Svojas Labs Applied AI Engineering syllabus PDF.`
+            `Hi ${CONTACT_CONFIG.instructorName}, please share the detailed 6-month Nodalix Academy Applied AI Engineering syllabus PDF.`
           )}
           variant="outline"
           size="md"

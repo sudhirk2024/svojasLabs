@@ -49,5 +49,5 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: >-
             pages deploy dist
-            --project-name=${{ vars.CLOUDFLARE_PAGES_PROJECT || 'svojas-labs-web' }}
+            --project-name=${{ vars.CLOUDFLARE_PAGES_PROJECT || 'nodalix-academy-web' }}
             --branch=${{ github.ref_name }}

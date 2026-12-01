@@ -1,9 +1,9 @@
 {
-  "name": "svojas-labs-web",
+  "name": "nodalix-academy-web",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Svojas Labs — Applied Enterprise AI Engineering. Static marketing site.",
+  "description": "Nodalix Academy — From Data Foundations to Production AI. Static marketing site.",
   "engines": {
     "node": ">=20"
   },

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://svojaslabs.in/sitemap.xml
+Sitemap: https://nodalix-academy-web.pages.dev/sitemap.xml

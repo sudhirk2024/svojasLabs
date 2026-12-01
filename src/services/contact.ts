@@ -9,6 +9,8 @@
  * UI rather than silently rendering a dead link.
  */
 
+import { BRAND } from '@/data/site';
+
 export interface ContactConfig {
   brandName: string;
   instructorName: string;
@@ -31,17 +33,17 @@ export interface ContactConfig {
 }
 
 export const CONTACT_CONFIG: ContactConfig = {
-  brandName: 'Svojas Labs',
+  brandName: BRAND.name,
   instructorName: 'Sudhir',
   city: 'Pune',
   phoneDisplay: '+91 98XXX XXXXX',
   whatsappNumber: '9198XXXXXXXX',
-  email: 'admissions@svojaslabs.in',
+  email: 'admissions@nodalixacademy.in',
   location: 'Viman Nagar, Pune (10 mins from EON IT Park Kharadi & Weikfield IT Park)',
   schedule: 'Weekends only (Sat & Sun) — in-person & live online',
-  lumaMasterclassUrl: 'https://lu.ma/svojas-labs',
-  calBookingUrl: 'https://cal.com/svojas-labs/15min',
-  linkedinUrl: 'https://linkedin.com/in/svojas-labs',
+  lumaMasterclassUrl: 'https://lu.ma/nodalix-academy',
+  calBookingUrl: 'https://cal.com/nodalix-academy/15min',
+  linkedinUrl: 'https://linkedin.com/in/nodalix-academy',
   lumaMasterclassReady: false,
   calBookingReady: false,
 };

@@ -12,7 +12,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'What are the weekend timings, and can I manage this alongside a full-time IT job?',
     answer:
-      'Yes—Svojas Labs is designed exclusively for working IT professionals. Live sessions run on Saturdays and Sundays (typically 3 hours per day, morning/mid-day IST) so you never conflict with weekday sprints or US/EU client overlap calls. Every session is recorded and backed by GitHub repos.',
+      'Yes—Nodalix Academy is designed exclusively for working IT professionals. Live sessions run on Saturdays and Sundays (typically 3 hours per day, morning/mid-day IST) so you never conflict with weekday sprints or US/EU client overlap calls. Every session is recorded and backed by GitHub repos.',
   },
   {
     question: 'What prerequisite experience is required to join?',

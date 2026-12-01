@@ -4,7 +4,7 @@ import { ButtonLink } from '@/components/ui/ButtonLink';
 
 export function NotFoundPage() {
   useSeo({
-    title: 'Page not found — Svojas Labs',
+    title: 'Page not found — Nodalix Academy',
     description: 'The page you requested does not exist.',
     path: '/404',
   });

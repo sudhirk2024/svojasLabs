@@ -1,5 +1,6 @@
 import { ArrowRight, Calendar, MessageCircle } from 'lucide-react';
 import { PROGRAM_HIGHLIGHTS, TECH_STACK } from '@/data/program';
+import { BRAND } from '@/data/site';
 import { COHORTS } from '@/data/cohorts';
 import { ButtonLink } from '@/components/ui/ButtonLink';
 import { Badge } from '@/components/ui/Badge';
@@ -34,14 +35,17 @@ export function HeroSection() {
           </Badge>
 
           <h1 className="text-balance text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.1]">
-            Applied enterprise AI engineering for{' '}
+            From data foundations to{' '}
             <span className="bg-gradient-to-r from-indigo-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">
-              {/* Non-breaking hyphens keep “mid-to-senior” on one line. */}
-              mid&#8209;to&#8209;senior developers
+              production AI
             </span>
           </h1>
 
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          <p className="mx-auto mt-5 max-w-2xl text-balance text-sm font-medium text-slate-200 sm:text-base">
+            {BRAND.positioning}.
+          </p>
+
+          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
             Skip beginner Python syntax and hollow placement gimmicks. Master production{' '}
             <span className="font-mono text-indigo-300">FastAPI</span>,{' '}
             <span className="font-mono text-indigo-300">Pydantic v2</span>,{' '}
@@ -49,7 +53,7 @@ export function HeroSection() {
             <span className="font-mono text-emerald-300">hybrid RAG</span>,{' '}
             <span className="font-mono text-indigo-300">SLMs</span> and{' '}
             <span className="font-mono text-indigo-300">LangGraph</span> agent systems over six
-            intensive, practitioner-led weekends.
+            intensive, practitioner-led months.
           </p>
 
           <div className="mt-9 flex flex-col items-center justify-center gap-3.5 sm:flex-row">

@@ -1,7 +1,7 @@
 /// <reference types="vite/client" />
 
 interface ImportMetaEnv {
-  /** Canonical origin for metadata and structured data, e.g. https://svojaslabs.in */
+  /** Canonical origin for metadata and structured data, e.g. https://nodalixacademy.in */
   readonly VITE_SITE_URL?: string;
   /** plausible | umami | ga4 */
   readonly VITE_ANALYTICS_PROVIDER?: 'plausible' | 'umami' | 'ga4';

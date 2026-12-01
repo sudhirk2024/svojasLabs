@@ -37,7 +37,7 @@ export const PLANS: Plan[] = [
     ],
     ctaLabel: 'Enquire about the monthly plan',
     waMessage:
-      "Hi Sudhir, I'm interested in the Monthly Subscription plan (₹29,000/month) at Svojas Labs. Please share the next cohort start date and enrolment steps.",
+      "Hi Sudhir, I'm interested in the Monthly Subscription plan (₹29,000/month) at Nodalix Academy. Please share the next cohort start date and enrolment steps.",
     highlighted: false,
   },
   {
@@ -59,7 +59,7 @@ export const PLANS: Plan[] = [
     ],
     ctaLabel: 'Enquire about the 6-month programme',
     waMessage:
-      "Hi Sudhir, I'm interested in the 6-Month Complete Programme (₹1,44,999 upfront — save ₹29,001) at Svojas Labs. Let's discuss cohort dates and fit.",
+      "Hi Sudhir, I'm interested in the 6-Month Complete Programme (₹1,44,999 upfront — save ₹29,001) at Nodalix Academy. Let's discuss cohort dates and fit.",
     highlighted: true,
   },
 ];

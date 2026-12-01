@@ -8,7 +8,7 @@ import { CourseCard } from '@/features/courses/CourseCard';
 
 export function CoursesPage() {
   useSeo({
-    title: 'Courses — Svojas Labs',
+    title: 'Courses — Nodalix Academy',
     description:
       'The six-month Applied Enterprise AI Engineering programme plus focused intensives on production RAG, LangGraph agent systems and FastAPI backends.',
     path: '/courses',

@@ -7,14 +7,14 @@ import { PostCard } from '@/features/resources/PostCard';
 
 export function ResourcesPage() {
   useSeo({
-    title: 'Engineering resources — Svojas Labs',
+    title: 'Engineering resources — Nodalix Academy',
     description:
       'Notes on multi-tenant isolation with PostgreSQL row-level security, retrieval evaluation, and inference cost routing for production AI systems.',
     path: '/resources',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'Blog',
-      name: 'Svojas Labs engineering resources',
+      name: 'Nodalix Academy engineering resources',
       blogPost: POSTS.map((post) => ({
         '@type': 'BlogPosting',
         headline: post.title,

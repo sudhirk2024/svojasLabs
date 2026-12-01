@@ -32,7 +32,7 @@ export const POSTS: Post[] = [
     category: 'Architecture',
     publishedAt: '2026-11-18',
     readingMinutes: 6,
-    author: 'Svojas Labs',
+    author: 'Nodalix Academy',
     blocks: [
       {
         type: 'p',
@@ -75,7 +75,7 @@ export const POSTS: Post[] = [
     category: 'Evaluation',
     publishedAt: '2026-11-04',
     readingMinutes: 5,
-    author: 'Svojas Labs',
+    author: 'Nodalix Academy',
     blocks: [
       {
         type: 'p',
@@ -109,7 +109,7 @@ export const POSTS: Post[] = [
     category: 'Cost engineering',
     publishedAt: '2026-10-21',
     readingMinutes: 7,
-    author: 'Svojas Labs',
+    author: 'Nodalix Academy',
     blocks: [
       {
         type: 'p',

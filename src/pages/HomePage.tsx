@@ -1,6 +1,7 @@
 import { useSeo, SITE_URL } from '@/services/seo';
 import { CONTACT_CONFIG } from '@/services/contact';
 import { FAQ_ITEMS } from '@/data/faq';
+import { BRAND } from '@/data/site';
 import { PLANS } from '@/data/pricing';
 import { HeroSection } from '@/features/hero/HeroSection';
 import { ArchitectureSection } from '@/features/architecture/ArchitectureSection';
@@ -25,7 +26,7 @@ const structuredData = [
     name: CONTACT_CONFIG.brandName,
     url: SITE_URL,
     description:
-      'Applied enterprise AI engineering training for mid-to-senior software engineers, delivered on weekends in Pune and live online across India.',
+      'Applied Data Science and Enterprise AI training for mid-to-senior engineers — from data foundations to production AI. Delivered on weekends in Pune and live online across India.',
     email: CONTACT_CONFIG.email,
     address: {
       '@type': 'PostalAddress',
@@ -71,9 +72,9 @@ const structuredData = [
 
 export function HomePage() {
   useSeo({
-    title: 'Svojas Labs — Applied Enterprise AI Engineering for Senior Engineers',
+    title: `${BRAND.name} — ${BRAND.tagline}`,
     description:
-      'A weekend, practitioner-led programme for 3+ year engineers: production FastAPI, Pydantic v2, PostgreSQL + pgvector with RLS, hybrid RAG, SLM routing and LangGraph agents. In-person in Viman Nagar, Pune and live online across India.',
+      'Applied Data Science & Enterprise AI — built by engineers, for engineers. A weekend programme for 3+ year engineers: production FastAPI, Pydantic v2, PostgreSQL + pgvector with RLS, hybrid RAG, SLM routing and LangGraph agents. In-person in Viman Nagar, Pune and live online across India.',
     path: '/',
     jsonLd: structuredData,
   });
