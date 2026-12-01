@@ -23,10 +23,10 @@ export interface InstructorProfile {
 }
 
 export const INSTRUCTOR: InstructorProfile = {
-  name: 'Sudhir',
+  name: 'Your trainer',
   role: 'Principal AI Engineer & Programme Instructor',
   bio: [
-    'Sudhir builds and operates production AI systems: multi-tenant retrieval services, typed Python backends, agentic workflows with hard guardrails, and the observability that keeps them honest under real enterprise load.',
+    'Your trainer builds and operates production AI systems: multi-tenant retrieval services, typed Python backends, agentic workflows with hard guardrails, and the observability that keeps them honest under real enterprise load.',
     'The programme exists because the gap is no longer model knowledge. It is isolation, latency budgets, evaluation, and cost control — the engineering that separates a demo from a service a bank or insurer will actually run.',
   ],
   focusAreas: [

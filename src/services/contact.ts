@@ -34,7 +34,7 @@ export interface ContactConfig {
 
 export const CONTACT_CONFIG: ContactConfig = {
   brandName: BRAND.name,
-  instructorName: 'Sudhir',
+  instructorName: 'your trainer',
   city: 'Pune',
   phoneDisplay: '+91 98XXX XXXXX',
   whatsappNumber: '9198XXXXXXXX',
@@ -73,5 +73,5 @@ export function buildMailtoUrl(subject?: string): string {
 
 /** Standard opening line used by the floating CTA and header button. */
 export function generalEnquiryMessage(): string {
-  return `Hi ${CONTACT_CONFIG.instructorName}, I'd like to enquire about the Applied Enterprise AI Engineering weekend programme at ${CONTACT_CONFIG.brandName}.`;
+  return `Hi there, I'd like to enquire about the Applied Enterprise AI Engineering weekend programme at ${CONTACT_CONFIG.brandName}.`;
 }

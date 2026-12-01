@@ -74,7 +74,7 @@ export function CourseOverview({ course }: CourseOverviewProps) {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink
                 href={buildWhatsAppUrl(
-                  `Hi ${CONTACT_CONFIG.instructorName}, I'd like details about ${course.title} at ${CONTACT_CONFIG.brandName}.`
+                  `Hi there, I'd like details about ${course.title} at ${CONTACT_CONFIG.brandName}.`
                 )}
                 variant="whatsapp"
                 size="lg"

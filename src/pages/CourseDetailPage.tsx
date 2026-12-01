@@ -87,7 +87,7 @@ export function CourseDetailPage() {
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <ButtonLink
               href={buildWhatsAppUrl(
-                `Hi ${CONTACT_CONFIG.instructorName}, I'd like a fit check for ${course.title}. My stack is:`
+                `Hi there, I'd like a fit check for ${course.title}. My stack is:`
               )}
               variant="whatsapp"
               size="lg"

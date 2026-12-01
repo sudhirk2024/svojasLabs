@@ -22,7 +22,7 @@ export function InstructorSection() {
         <div className="rounded-2xl border border-slate-800 bg-slate-950 p-7 text-white shadow-xl lg:col-span-5">
           <div className="flex items-center gap-4">
             <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 to-emerald-500 text-xl font-bold text-white">
-              {INSTRUCTOR.name.charAt(0)}
+              <Terminal className="h-6 w-6" aria-hidden="true" />
             </div>
             <div>
               <h3 className="text-xl font-bold text-white">{INSTRUCTOR.name}</h3>

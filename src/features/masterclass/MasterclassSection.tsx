@@ -69,7 +69,7 @@ export function MasterclassSection() {
               )}
               <ButtonLink
                 href={buildWhatsAppUrl(
-                  `Hi ${CONTACT_CONFIG.instructorName}, please notify me on WhatsApp for the upcoming free 90-minute architecture masterclass (FastAPI + PostgreSQL RLS).`
+                  `Hi there, please notify me on WhatsApp for the upcoming free 90-minute architecture masterclass (FastAPI + PostgreSQL RLS).`
                 )}
                 variant={CONTACT_CONFIG.lumaMasterclassReady ? 'on-dark-outline' : 'primary'}
                 size="lg"

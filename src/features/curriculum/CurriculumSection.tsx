@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { BookOpen, MessageCircle } from 'lucide-react';
 import { CURRICULUM_TIERS } from '@/data/program';
-import { buildWhatsAppUrl, CONTACT_CONFIG } from '@/services/contact';
+import { buildWhatsAppUrl } from '@/services/contact';
 import { Section } from '@/components/ui/Section';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ButtonLink } from '@/components/ui/ButtonLink';
@@ -29,7 +29,7 @@ export function CurriculumSection() {
         />
         <ButtonLink
           href={buildWhatsAppUrl(
-            `Hi ${CONTACT_CONFIG.instructorName}, please share the detailed 6-month Nodalix Academy Applied AI Engineering syllabus PDF.`
+            `Hi there, please share the detailed 6-month Nodalix Academy Applied AI Engineering syllabus PDF.`
           )}
           variant="outline"
           size="md"

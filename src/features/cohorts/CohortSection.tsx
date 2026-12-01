@@ -47,7 +47,7 @@ function CohortCard({ cohort }: { cohort: Cohort }) {
 
       <a
         href={buildWhatsAppUrl(
-          `Hi ${CONTACT_CONFIG.instructorName}, I'd like details about the ${cohort.label} (${cohort.mode}, ${cohort.startsOn}) at ${CONTACT_CONFIG.brandName}.`
+          `Hi there, I'd like details about the ${cohort.label} (${cohort.mode}, ${cohort.startsOn}) at ${CONTACT_CONFIG.brandName}.`
         )}
         target="_blank"
         rel="noopener noreferrer"

@@ -78,8 +78,8 @@ export function EnquiryBuilder() {
 
   const message = useMemo(() => {
     const greeting = name.trim()
-      ? `Hi ${CONTACT_CONFIG.instructorName}, I'm ${name.trim()}.`
-      : `Hi ${CONTACT_CONFIG.instructorName},`;
+      ? `Hi there, I'm ${name.trim()}.`
+      : `Hi there,`;
     const parts = [
       `${greeting} I'm reaching out regarding ${CONTACT_CONFIG.brandName}.`,
       `• Experience: ${experience}`,
