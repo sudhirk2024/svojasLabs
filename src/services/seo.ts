@@ -9,11 +9,15 @@ import { BRAND } from '@/data/site';
  * without pulling in a full metadata framework.
  */
 
-/** Canonical origin, overridable per environment via VITE_SITE_URL. */
-export const SITE_URL = (import.meta.env.VITE_SITE_URL ?? 'https://nodalix-academy-web.pages.dev').replace(
-  /\/+$/,
-  ''
-);
+/**
+ * Canonical origin, overridable per environment via VITE_SITE_URL.
+ *
+ * CI passes the variable even when it is unset, which surfaces as an empty
+ * string rather than undefined — `??` would not catch that and every canonical
+ * URL would lose its origin, so fall back on any falsy value.
+ */
+const configuredSiteUrl = (import.meta.env.VITE_SITE_URL ?? '').replace(/\/+$/, '');
+export const SITE_URL = configuredSiteUrl || 'https://nodalix-academy-web.pages.dev';
 export const SITE_NAME = BRAND.name;
 
 interface SeoOptions {
