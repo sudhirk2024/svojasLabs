@@ -20,7 +20,7 @@ export const FAQ_ITEMS: FaqItem[] = [
       'You should have 3+ years of software engineering, backend, full-stack, cloud, or data engineering experience (in Python, Java, C#, Go, or Node.js). We do not waste weeks teaching basic variables or loops—if you are strong in another backend language, we provide a fast-track Python/async primer before week 1.',
   },
   {
-    question: 'Is there any difference between Viman Nagar in-person and pan-India live online?',
+    question: 'Is there any difference between Kharadi in-person and pan-India live online?',
     answer:
       'Both cohorts follow the exact same live weekend schedule, architecture labs, code reviews, and direct instructor access. In-person learners in Kharadi get whiteboard architecture sessions and peer networking in East Pune, while live online engineers participate in real time with interactive screen-sharing and Q&A.',
   },

@@ -11,7 +11,7 @@ export function PricingSection() {
         id="pricing-heading"
         eyebrow="Transparent tuition"
         title="Simple, no-gimmick pricing"
-        description="Same weekend access, same production codebase and direct mentorship across both plans — whether you join in Viman Nagar or live online."
+        description="Same weekend access, same production codebase and direct mentorship across both plans — whether you join in Kharadi or live online."
         align="center"
       />
 
