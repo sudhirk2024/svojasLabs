@@ -59,12 +59,12 @@ export const DELIVERY_MODES: DeliveryMode[] = [
     id: 'in-person',
     icon: 'building',
     eyebrow: 'In-person weekend cohort',
-    title: 'Viman Nagar, East Pune',
+    title: 'Kharadi, East Pune',
     description:
       'Collaborate face-to-face on whiteboards, pair-debug production FastAPI & PostgreSQL pipelines, and network with senior engineers from Pune’s premier tech parks—without battling weekday traffic.',
     tagsTitle: 'Engineers join us from',
     tags: [
-      'Viman Nagar',
+      'Kharadi',
       'Kharadi (EON IT Park)',
       'Wadgaon Sheri',
       'Yerwada (Commerzone)',

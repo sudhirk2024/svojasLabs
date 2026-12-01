@@ -29,7 +29,7 @@ export const PLANS: Plan[] = [
     description:
       'Ideal for working engineers who want zero long-term lock-in while progressing through the six-month roadmap.',
     features: [
-      'Live weekend sessions (in-person Viman Nagar or pan-India online)',
+      'Live weekend sessions (in-person Kharadi or pan-India online)',
       'Hands-on architectural code reviews & debugging clinics',
       'Full access to session recordings & current tier GitHub repos',
       'Private practitioner WhatsApp community access',
@@ -54,7 +54,7 @@ export const PLANS: Plan[] = [
       'Complete access to all 3 progressive tiers (months 1 to 6)',
       '1-on-1 architecture capstone defence & production code reviews',
       'Lifetime access to all enterprise reference repositories & updates',
-      'Priority seat guarantee for Viman Nagar weekend in-person cohorts',
+      'Priority seat guarantee for Kharadi weekend in-person cohorts',
       'Direct WhatsApp & 1-on-1 technical office hours with the instructor',
     ],
     ctaLabel: 'Enquire about the 6-month programme',

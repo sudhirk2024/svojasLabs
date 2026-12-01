@@ -46,7 +46,7 @@ export function Header() {
               </span>
             </span>
             <span className="hidden text-[11px] text-slate-400 sm:block">
-              Viman Nagar, Pune • Pan-India live
+              Kharadi, Pune • Pan-India live
             </span>
           </span>
         </Link>

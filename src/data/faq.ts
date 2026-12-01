@@ -22,7 +22,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Is there any difference between Viman Nagar in-person and pan-India live online?',
     answer:
-      'Both cohorts follow the exact same live weekend schedule, architecture labs, code reviews, and direct instructor access. In-person learners in Viman Nagar get whiteboard architecture sessions and peer networking in East Pune, while live online engineers participate in real time with interactive screen-sharing and Q&A.',
+      'Both cohorts follow the exact same live weekend schedule, architecture labs, code reviews, and direct instructor access. In-person learners in Kharadi get whiteboard architecture sessions and peer networking in East Pune, while live online engineers participate in real time with interactive screen-sharing and Q&A.',
   },
   {
     question: 'Do you offer a "100% placement guarantee"?',

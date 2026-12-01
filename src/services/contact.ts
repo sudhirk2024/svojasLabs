@@ -39,7 +39,7 @@ export const CONTACT_CONFIG: ContactConfig = {
   phoneDisplay: '+91 98XXX XXXXX',
   whatsappNumber: '9198XXXXXXXX',
   email: 'admissions@nodalixacademy.in',
-  location: 'Viman Nagar, Pune (10 mins from EON IT Park Kharadi & Weikfield IT Park)',
+  location: 'Kharadi, Pune (10 mins from EON IT Park Kharadi & Weikfield IT Park)',
   schedule: 'Weekends only (Sat & Sun) — in-person & live online',
   lumaMasterclassUrl: 'https://lu.ma/nodalix-academy',
   calBookingUrl: 'https://cal.com/nodalix-academy/15min',

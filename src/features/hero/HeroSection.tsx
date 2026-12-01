@@ -30,7 +30,7 @@ export function HeroSection() {
               className="h-2 w-2 shrink-0 rounded-full bg-emerald-400 animate-pulse"
               aria-hidden="true"
             />
-            <span className="whitespace-nowrap">Weekend in-person: Viman Nagar, Pune</span>
+            <span className="whitespace-nowrap">Weekend in-person: Kharadi, Pune</span>
             <span className="hidden text-slate-500 sm:inline" aria-hidden="true">
               •
             </span>

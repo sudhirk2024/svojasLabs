@@ -74,7 +74,7 @@ export function HomePage() {
   useSeo({
     title: `${BRAND.name} — ${BRAND.tagline}`,
     description:
-      'Applied Data Science & Enterprise AI — built by engineers, for engineers. A weekend programme for 3+ year engineers: production FastAPI, Pydantic v2, PostgreSQL + pgvector with RLS, hybrid RAG, SLM routing and LangGraph agents. In-person in Viman Nagar, Pune and live online across India.',
+      'Applied Data Science & Enterprise AI — built by engineers, for engineers. A weekend programme for 3+ year engineers: production FastAPI, Pydantic v2, PostgreSQL + pgvector with RLS, hybrid RAG, SLM routing and LangGraph agents. In-person in Kharadi, Pune and live online across India.',
     path: '/',
     jsonLd: structuredData,
   });

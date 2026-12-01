@@ -21,7 +21,7 @@ export function Footer() {
             </Link>
             <p className="mt-3 max-w-xs text-xs leading-relaxed text-slate-400">
               Applied enterprise AI engineering for mid-to-senior developers. Weekend in-person in
-              Viman Nagar, Pune and live online across India.
+              Kharadi, Pune and live online across India.
             </p>
             <a
               href={CONTACT_CONFIG.linkedinUrl}

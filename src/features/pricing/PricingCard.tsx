@@ -15,7 +15,7 @@ export function PricingCard({ plan }: PricingCardProps) {
   return (
     <div
       className={cn(
-        'relative flex flex-col justify-between rounded-2xl p-8',
+        'relative flex flex-col justify-between rounded-2xl p-8 animate-card-in animate-card-in-delay-2',
         featured
           ? 'border-2 border-indigo-600 bg-slate-950 text-white shadow-2xl shadow-indigo-500/15'
           : 'border border-slate-200 bg-slate-50 text-slate-900 shadow-sm transition-shadow hover:shadow-md'

@@ -15,7 +15,7 @@ const STATUS_TONE = {
 
 function CohortCard({ cohort }: { cohort: Cohort }) {
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm animate-card-in animate-card-in-delay-3">
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-wider text-indigo-600">

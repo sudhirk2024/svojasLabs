@@ -5,7 +5,7 @@ import { trackEvent } from '@/services/analytics';
 import { cn } from '@/lib/cn';
 
 const EXPERIENCE_OPTIONS = ['3–5 yrs', '5–10 yrs', '10+ yrs'];
-const MODE_OPTIONS = ['Viman Nagar in-person (Pune)', 'Live online (pan-India)'];
+const MODE_OPTIONS = ['Kharadi in-person (Pune)', 'Live online (pan-India)'];
 const TOPIC_OPTIONS = [
   '6-month syllabus PDF',
   '1-on-1 career-fit call',

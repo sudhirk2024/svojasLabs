@@ -11,7 +11,7 @@ export function CourseCard({ course }: CourseCardProps) {
   const planned = course.status === 'planned';
 
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md">
+    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md animate-card-in animate-card-in-delay-1">
       <div className="flex flex-wrap items-center gap-2">
         <Badge tone={planned ? 'slate' : 'indigo'} size="sm">
           {course.kind}
